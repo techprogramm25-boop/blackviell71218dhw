@@ -1,0 +1,19 @@
+{
+  "commands": [
+    "help",
+    "about",
+    "whoami",
+    "date",
+    "clear",
+    "modules",
+    "lesson",
+    "ip-info",
+    "ports",
+    "hash-demo",
+    "password-check",
+    "scan-demo",
+    "status",
+    "ethics"
+  ],
+  "mode": "local-simulation"
+}

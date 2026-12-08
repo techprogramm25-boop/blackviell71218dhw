@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070b12"><title>BLACKVEIL // Cyber Lab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="scanlines"></div><div class="shell">
+<header class="top"><a class="brand" href="#"><span class="sigil">◈</span> BLACKVEIL<span class="muted">_LAB</span></a><div class="status"><i></i> SYSTEM ONLINE <span id="clock">--:--:--</span></div></header>
+<section class="hero"><div class="eyebrow">AUTHORIZED SECURITY RESEARCH PLATFORM</div><h1>THINK LIKE AN<br><span>ETHICAL HACKER.</span></h1><p>A practical cyber-security learning environment. Explore network concepts, threat intelligence, defensive tools and safe simulations — without targeting real people or systems.</p><div class="hero-actions"><button class="primary" data-go="terminal">OPEN TERMINAL <b>↗</b></button><button class="ghost" data-go="modules">EXPLORE MODULES</button></div><div class="hero-foot"><span>BUILD 2026.12</span><span>● LOCAL SIMULATION MODE</span><span>NO REAL TARGETS</span></div></section>
+<div class="metrics"><div><small>LEARNING MODULES</small><strong>08</strong></div><div><small>SAFE COMMANDS</small><strong>24</strong></div><div><small>LIVE TARGETS</small><strong>00</strong></div><div><small>SECURITY MODE</small><strong class="green">DEFENSIVE</strong></div></div>
+<main>
+<section id="modules" class="section"><div class="section-head"><div><div class="eyebrow">01 / KNOWLEDGE BASE</div><h2>OPERATIONS DECK</h2></div><span class="hint">SELECT A MODULE TO BEGIN</span></div><div class="cards">
+<article class="module"><div class="ico">⌘</div><small>01 / NETWORKS</small><h3>Network Fundamentals</h3><p>IP addresses, DNS, ports, routing and how devices communicate.</p><button data-module="network">OPEN MODULE →</button></article>
+<article class="module"><div class="ico">⌕</div><small>02 / RECON</small><h3>Asset Discovery</h3><p>Learn inventory and scanning concepts for networks you own or are authorized to test.</p><button data-module="recon">OPEN MODULE →</button></article>
+<article class="module"><div class="ico">⬡</div><small>03 / LINUX</small><h3>Linux & Terminal</h3><p>Practice useful shell commands in a harmless local command simulator.</p><button data-module="linux">OPEN MODULE →</button></article>
+<article class="module"><div class="ico">⛨</div><small>04 / DEFENSE</small><h3>Threat Protection</h3><p>Understand malware behavior, backups, patching and endpoint protection.</p><button data-module="defense">OPEN MODULE →</button></article>
+<article class="module"><div class="ico">▣</div><small>05 / WEB</small><h3>Web Security</h3><p>Study authentication, input validation, HTTPS and common web risks.</p><button data-module="web">OPEN MODULE →</button></article>
+<article class="module"><div class="ico">◉</div><small>06 / PRIVACY</small><h3>Digital Footprint</h3><p>Protect your own identity, reduce data exposure and spot impersonation.</p><button data-module="privacy">OPEN MODULE →</button></article>
+<article class="module"><div class="ico">⚑</div><small>07 / INCIDENTS</small><h3>Incident Response</h3><p>Follow a structured process when an account or device may be compromised.</p><button data-module="incident">OPEN MODULE →</button></article>
+<article class="module"><div class="ico">⌁</div><small>08 / LAB</small><h3>Cyber Range</h3><p>Run fictional scenarios and test your defensive decision-making.</p><button data-module="range">OPEN MODULE →</button></article>
+</div></section>
+<section id="terminal" class="section"><div class="section-head"><div><div class="eyebrow">02 / COMMAND INTERFACE</div><h2>SIMULATED TERMINAL</h2></div><span class="hint">TYPE <b>help</b> FOR COMMANDS</span></div>
+<div class="terminal"><div class="termbar"><span>● ● ●</span><span>blackveil@lab:~</span><span>SAFE MODE</span></div><div class="termout" id="output"><p class="dim">BLACKVEIL training shell v1.0. Type <b>help</b> to list available commands.</p><p class="ok">This terminal is a local simulator. It does not scan or contact external devices.</p></div><form id="cmdform"><label>visitor@blackveil:~$</label><input id="command" autocomplete="off" spellcheck="false" placeholder="enter a command..." aria-label="Terminal command"><button>RUN ↵</button></form></div>
+</section>
+<section class="section split"><div><div class="eyebrow">03 / ETHICS FIRST</div><h2>REAL SKILLS.<br><span>RESPONSIBLE USE.</span></h2></div><p>BLACKVEIL is designed for learning and authorized security work. Real testing belongs in a lab you control, a deliberately vulnerable training target, or a system where you have clear written permission. No account break-ins, spyware, malware deployment, CCTV access or Wi-Fi cracking features are included.</p></section>
+</main>
+<footer><span>BLACKVEIL CYBER LAB</span><span>LEARN · TEST · DEFEND</span><span>© 2026</span></footer>
+</div>
+<div class="modal" id="modal" aria-hidden="true"><div class="modal-box"><button class="close" id="close">×</button><div class="eyebrow" id="modal-tag">MODULE</div><h2 id="modal-title"></h2><div id="modal-body"></div></div></div>
+<script src="app.js"></script>
+</body></html>
